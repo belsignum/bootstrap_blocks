@@ -44,6 +44,12 @@ fields:
         label: LLL:EXT:bootstrap_blocks/ContentBlocks/ContentElements/teaser/Language/Labels.xlf:field.teaser.frame
         default: none
 
+      # Core field "imageborder": the Bootstrap class border on the card; width and colour come from the site
+      - identifier: imageborder
+        useExistingField: true
+        label: LLL:EXT:bootstrap_blocks/ContentBlocks/ContentElements/teaser/Language/Labels.xlf:field.teaser.border
+        description: LLL:EXT:bootstrap_blocks/ContentBlocks/ContentElements/teaser/Language/Labels.xlf:field.teaser.border.description
+
 
   - identifier: bodytext
     useExistingField: true

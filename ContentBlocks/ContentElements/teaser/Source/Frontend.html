@@ -22,6 +22,7 @@
     imageorient-{data.imageorient}
     {f:render(section: 'Text-align', arguments: '{data: data}')}
     preset-{data.frame_class}
+    {f:if(condition: data.imageborder, then: 'border')}
     layout-{data.layout}
     {f:render(partial: 'Misc/SpaceBefore', arguments: '{data: data}')}
     {f:render(partial: 'Misc/SpaceAfter', arguments: '{data: data}')}

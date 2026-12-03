@@ -59,6 +59,11 @@
             <code>preset-{data.frame_class}</code>
         </f:render>
     </f:if>
+    <f:if condition="{data.imageborder}">
+        <f:render section="Row" arguments="{label: '{labels}field.teaser.border'}" contentAs="value">
+            <code>border</code>
+        </f:render>
+    </f:if>
     <f:if condition="{data.header_link}">
         <f:render section="Row" arguments="{label: '{labels}preview.button'}" contentAs="value">
             <f:if condition="{data.subheader}">

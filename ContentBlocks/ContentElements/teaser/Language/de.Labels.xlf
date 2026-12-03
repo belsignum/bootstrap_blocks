@@ -13,6 +13,8 @@
 			<trans-unit id="field.cta.label"><source>Button Label</source><target>Button-Beschriftung</target></trans-unit>
 			<trans-unit id="field.icon"><source>Button icon (optional)</source><target>Button-Icon (optional)</target></trans-unit>
 			<trans-unit id="field.teaser.frame"><source>Card preset</source><target>Karten-Preset</target></trans-unit>
+			<trans-unit id="field.teaser.border"><source>Border</source><target>Rahmen</target></trans-unit>
+			<trans-unit id="field.teaser.border.description"><source>Draws a border around the card (Bootstrap class border). Width and colour come from the site.</source><target>Zeichnet einen Rahmen um die Karte (Bootstrap-Klasse border). Breite und Farbe bestimmt die Website.</target></trans-unit>
 			<trans-unit id="field.teaser.background"><source>Background image</source><target>Hintergrundbild</target></trans-unit>
 			<trans-unit id="field.teaser.background.description"><source>Fills the card behind text and media. The card preset decides how it is shown, e.g. darkened.</source><target>Füllt die Karte hinter Text und Bild. Wie es erscheint, etwa abgedunkelt, bestimmt das Karten-Preset.</target></trans-unit>
 
