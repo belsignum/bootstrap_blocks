@@ -15,14 +15,18 @@ final class ItemsProvider
     /**
      * Resolve PageTS for the current record (falls back to the first site root).
      *
+     * The page comes from effectivePid, which FormEngine passes to every itemsProcFunc. The pid of the row is no page
+     * for a new record placed after another one: FormEngine sets it to the negative uid of that record. The variants
+     * of the record's page were then only offered after the first save; until then those of the first site.
+     *
      * @param array $config itemsProcFunc config
      * @return array Merged PageTS array
      */
     private function resolvePageTs(array $config): array
     {
-        $pid = 0;
+        $pid = (int)($config['effectivePid'] ?? 0);
 
-        if (!empty($config['row']['pid'])) {
+        if ($pid <= 0 && (int)($config['row']['pid'] ?? 0) > 0) {
             $pid = (int)$config['row']['pid'];
         }
 
